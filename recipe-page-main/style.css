@@ -1,0 +1,131 @@
+@font-face {
+    font-family: 'Young Serif';
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+    font-weight: 200;
+    
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+     font-family: 'Young Serif', serif;
+    background-color: hsl(30, 54%, 97%);
+    
+}
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+    display: flex;
+    flex-direction: column;
+    
+}
+.imagg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1.5rem;
+}
+img{
+    width: 95%;
+    max-width: 740px;
+    border-radius: 20px;
+}
+.intr{
+    margin-left: 1.5rem;
+}
+.prep{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 20px;
+    margin: 1.5rem;
+    background-color:hsl(332, 51%, 93%) ;
+    padding:0 1.2rem;
+}
+.prep h3{
+    color: hsl(332, 51%, 32%);
+}
+.prep li{
+    padding: 0.5rem;
+}
+.prep li::marker{
+    color: hsl(332, 51%, 32%);
+}
+.ingr{
+    margin-left: 1.5rem;
+    
+}
+.ingr h2{
+    color: hsl(14, 45%, 36%);
+}
+.ingr li::marker{
+    color: hsl(14, 45%, 36%);
+}
+.ingr li {
+    padding: 0.5rem;
+}
+.ins{
+    margin-left: 1.5rem;
+}
+.ins h2{
+    color: hsl(14, 45%, 36%);
+}
+.ins li{
+    padding: 0.5rem;
+    color:hsl(24, 5%, 18%);
+}
+.ins li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+.nutr {
+    margin-left: 1.5rem;
+    color: hsl(24, 5%, 18%);
+}
+.nutr h2{
+    color: hsl(14, 45%, 36%);
+}
+.nutr table{
+    margin: 1rem;
+    
+}
+.nutr table tr td{
+    padding: 0 1.5rem ;
+    width: 35rem;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+.nutr table tr td strong{
+    color: hsl(14, 45%, 36%);
+}
+.nutr table tr{
+    height: 2rem;
+
+}
+
+@media (max-width : 600px){
+    
+    main{
+        width: 100%;
+    }
+    .imagg{
+        margin: 0;
+    }
+    .imagg img{
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        border-radius: 0;
+    }
+    .prep{
+        padding: 0.5rem;
+        margin: 0.3rem;
+    }
+    .ingr , .ins , .nutr{
+        padding: 0.3rem;
+        margin-left: 0.3rem;
+    }
+}
